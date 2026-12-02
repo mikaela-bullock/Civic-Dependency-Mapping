@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true,
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "mcp__claude-in-chrome",
+      "mcp__computer-use",
+      "mcp__Claude_Browser",
+      "mcp__a4b055cb-c712-4c2b-aea5-4e654f5316ac",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c",
+      "Read(./.env)",
+      "Edit(./.env)"
+    ]
+  },
+  "disableClaudeAiConnectors": true,
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "excludedCommands": [
+      "git push *",
+      "git pull *",
+      "git fetch *"
+    ],
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "api.github.com",
+        "codeload.github.com",
+        "*.githubusercontent.com"
+      ]
+    }
+  }
+}
